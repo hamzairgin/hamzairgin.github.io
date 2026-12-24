@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RGN</title>
+  <meta name="description" content="RGN — oyunlar, yazılım ve 3D projeleri.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>try{var t=localStorage.getItem("rgn-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#hakkimda" aria-label="RGN ana sayfa">
+      <svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+        <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 46V18h10a7 7 0 0 1 0 14H14m10 0 8 14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M52 22a8 8 0 1 0 0 12v-5h-6" fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linejoin="round" transform="translate(-4 4) scale(.9)"/>
+      </svg>
+      <span>RGN</span>
+    </a>
+    <nav id="nav" aria-label="Ana menü"></nav>
+    <button id="theme" class="icon-btn" type="button" aria-label="Temayı değiştir">◐</button>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> RGN</span>
+    <span>Hamza Irgın</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
