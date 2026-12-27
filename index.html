@@ -924,6 +924,18 @@
       });
     });
 
+    function enforceHash410() {
+      if (window.location.hash !== '#410') {
+        try {
+          history.replaceState(null, '', window.location.pathname + window.location.search + '#410');
+        } catch (e) {
+          window.location.hash = '#410';
+        }
+      }
+    }
+    enforceHash410();
+    window.addEventListener('hashchange', enforceHash410);
+
     /* =========================================================================
        6. BAŞLATMA
        ========================================================================= */
